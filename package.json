@@ -1,0 +1,17 @@
+{
+  "name": "oxibench",
+  "version": "1.0.0",
+  "description": "OxiBench – solid oxide cell test analysis (OCV, I–V, CA, EIS)",
+  "private": true,
+  "license": "MIT",
+  "author": "Tecush Mohammadi",
+  "homepage": "https://github.com/Tecush/OxiBench",
+  "scripts": {
+    "build": "node scripts/build.js"
+  },
+  "devDependencies": {
+    "@neutralinojs/neu": "11.8.0",
+    "adm-zip": "0.5.16",
+    "resedit": "3.1.1"
+  }
+}

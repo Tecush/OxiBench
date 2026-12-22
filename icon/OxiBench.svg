@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#123a63"/><stop offset="1" stop-color="#06182c"/></linearGradient>
+ <linearGradient id="gb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fe0ff"/><stop offset="1" stop-color="#3b8cff"/></linearGradient>
+ <linearGradient id="ge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dbe6f0"/></linearGradient>
+ <linearGradient id="go" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc07a"/><stop offset="1" stop-color="#ff7a2e"/></linearGradient>
+ <linearGradient id="arc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5fc4ff"/><stop offset="1" stop-color="#a9e6ff"/></linearGradient>
+ <radialGradient id="dot" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#ffd2a1"/><stop offset="1" stop-color="#ff7a2e"/></radialGradient>
+</defs>
+<rect x="32" y="32" width="960" height="960" rx="216" fill="url(#bg)"/>
+<rect x="34" y="34" width="956" height="956" rx="214" fill="none" stroke="#8fd3ff" stroke-opacity=".22" stroke-width="4"/>
+<!-- Nyquist arc rising from behind the cell -->
+<path d="M 140 572 A 392 392 0 0 1 884 572" fill="none" stroke="url(#arc)" stroke-width="40" stroke-linecap="round"/>
+<polygon points="212,690 512,840 512,898 212,748" fill="#e0621c"/><polygon points="512,840 812,690 812,748 512,898" fill="#b84a10"/><polygon points="512,540 812,690 512,840 212,690" fill="url(#go)"/>
+<polygon points="212,628 512,778 512,800 212,650" fill="#c3d1df"/><polygon points="512,778 812,628 812,650 512,800" fill="#9fb2c6"/><polygon points="512,478 812,628 512,778 212,628" fill="url(#ge)"/>
+<polygon points="212,552 512,702 512,760 212,610" fill="#1f70d8"/><polygon points="512,702 812,552 812,610 512,760" fill="#154fa8"/><polygon points="512,402 812,552 512,702 212,552" fill="url(#gb)"/>
+<circle cx="512" cy="304" r="46" fill="url(#dot)"/>
+<circle cx="512" cy="304" r="46" fill="none" stroke="#0a2540" stroke-width="10"/>
+</svg>

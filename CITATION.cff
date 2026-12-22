@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use OxiBench in published work, please cite it as below."
+type: software
+title: "OxiBench: solid oxide cell test analysis"
+abstract: >-
+  OxiBench analyses solid oxide cell test data: Nernst open-circuit voltage
+  and leak check, I–V (linear sweep) curves with ASR, peak power and
+  activation energy, chronoamperometric hold stability, and impedance spectra
+  fitted in ZScope (ohmic and polarisation resistance, electrode processes,
+  bias effect, voltage-loss breakdown, degradation and activation energies).
+  It reads BioLogic EC-Lab .mpr/.mpt files and ZScope .zscope projects and
+  runs entirely in the browser or as a Windows desktop app.
+authors:
+  - family-names: Mohammadi
+    given-names: Tecush
+    affiliation: "Jožef Stefan Institute, Department for Electronic Ceramics, Ljubljana, Slovenia"
+version: 1.0.0
+date-released: "2026-12-22"
+license: MIT
+repository-code: "https://github.com/Tecush/OxiBench"
+url: "https://tecush.github.io/OxiBench/"
+keywords:
+  - solid oxide cell
+  - solid oxide fuel cell
+  - solid oxide electrolysis cell
+  - electrochemical impedance spectroscopy
+  - open-circuit voltage
+  - polarization curve
+  - chronoamperometry
+  - area-specific resistance
+  - degradation
+  - EC-Lab
+references:
+  - type: software
+    title: "ZScope"
+    authors:
+      - family-names: Mohammadi
+        given-names: Tecush
+      - family-names: Sharifi
+        given-names: Tayebeh
+    version: 2.2.0
+    doi: "10.5281/zenodo.20357547"
