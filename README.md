@@ -8,7 +8,7 @@
 
 <p align="center">
   <!-- After the first Zenodo release, replace XXXXXXX with the concept record number (see RELEASING.md) -->
-  <a href="https://doi.org/10.5281/zenodo.10.5281/zenodo.25525161"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.10.5281/zenodo.25525161.svg" alt="DOI"></a>
+  <a href="https://doi.org/10.5281/zenodo.25525161"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25525161.svg" alt="DOI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License"></a>
   <a href="https://github.com/Tecush/OxiBench/releases/latest"><img src="https://img.shields.io/github/v/release/Tecush/OxiBench" alt="Latest release"></a>
 </p>
@@ -90,7 +90,7 @@ The desktop app uses the [Neutralinojs](https://neutralino.js.org) runtime, whic
 
 If you use OxiBench in published work, please cite the Zenodo record (the "Cite this repository" button on GitHub gives the format):
 
-> Mohammadi, T. (2026). *OxiBench: solid oxide cell test analysis* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.10.5281/zenodo.25525161
+> Mohammadi, T. (2026). *OxiBench: solid oxide cell test analysis* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25525161
 
 ## Author
 
